@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Temporadas</title>
+  <style>
+    body {
+      background-color: #0f1724;
+      color: white;
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+    h1 {
+      color: #ff6b6b;
+    }
+    .search-box {
+      margin-bottom: 20px;
+    }
+    .search-box input {
+      width: 100%;
+      padding: 10px;
+      font-size: 16px;
+      border: none;
+      border-radius: 8px;
+      background: #222;
+      color: white;
+    }
+    .contenedor {
+      display: flex;
+      flex-wrap: nowrap;
+      gap: 10px;
+      overflow-x: auto;
+      padding: 10px 0;
+    }
+    .temporada {
+      background-color: #222;
+      border-radius: 8px;
+      text-align: center;
+      padding: 5px;
+      min-width: 200px;
+      flex: 0 0 auto;
+    }
+    .temporada img {
+      width: 200px;
+      height: 300px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+    a {
+      color: #ff6b6b;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+
+  <!-- Buscador -->
+  <div class="search-box">
+    <input type="text" id="filtro" placeholder="Buscar temporada...">
+  </div>
+
+  <!-- Contenedor de tarjetas -->
+     <h1>Los 100</h1>
+  <div class="contenedor" id="contenedor">
+    <div class="temporada"><img src="https://pics.filmaffinity.com/the_hundred-674895049-large.jpg" alt="Temporada 1"><p>Los 100 Temporada 1</p><a href="https://mega.nz/folder/L0hD1ABC#YIZ7IOKFfxNVjxlQBAJuLA">descargar</a></div>
+    <div class="temporada"><img src="https://media.themoviedb.org/t/p/w500/wXdvZekVMTy2lIPZm8grSHH5YUV.jpg" alt="Temporada 2"><p>Los 100 Temporada 2</p><a href="https://mega.nz/folder/Tpok1aTI#QCojgotL9amn9QQ8jXPsYQ">descargar</a></div>
+    <div class="temporada"><img src="https://es.web.img2.acsta.net/pictures/16/02/16/12/19/556238.jpg" alt="Temporada 3"><p>Los 100 Temporada 3</p><a href="https://mega.nz/folder/OlY0haiS#MVYoRma6X7cTflZ6pYUzGQ">descargar</a></div>
+    <div class="temporada"><img src="https://images.justwatch.com/poster/243673095/s718/temporada-4.jpg" alt="Temporada 4"><p>Los 100 Temporada 4</p><a href="https://mega.nz/folder/O04kRboJ#XBF8J1KRZPOPq4C6mDQhbg">descargar</a></div>
+    <div class="temporada"><img src="https://images.justwatch.com/poster/243673103/s718/temporada-5.jpg" alt="Temporada 5"><p>Los 100 Temporada 5</p><a href="https://mega.nz/folder/v1ZlHIoR#YOA84HVJqdRwsEhf46uYcg">descargar</a></div>
+    <div class="temporada"><img src="https://es.web.img2.acsta.net/pictures/19/03/28/09/59/2978196.jpg" alt="Temporada 6"><p>Los 100 Temporada 6</p><a href="https://mega.nz/folder/e050FKqC#kNJFFo26-Jt6pxJioItIvA">descargar</a></div>
+    <div class="temporada"><img src="data:image/jpeg;base64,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" alt="Temporada 6">
+            <p>Los 100 Temporada 7</p><a href="https://mega.nz/folder/TlxmQJ7K#iNc5atcfIZkZP0RudKy0ews">descargar</a></div>
+  </div>
+
+<h1>Torrente</h1>
+<div class="contenedor" id="contenedor">
+ <div class="temporada"><img src="https://pics.filmaffinity.com/the_hundred-674895049-large.jpg" alt="Temporada 1"><p>Torrente, el brazo tonto de la ley</p><a href="https://mega.nz/folder/L0hD1ABC#YIZ7IOKFfxNVjxlQBAJuLA">descargar</a></div>
+    <div class="temporada"><img src="https://media.themoviedb.org/t/p/w500/wXdvZekVMTy2lIPZm8grSHH5YUV.jpg" alt="Temporada 2"><p>Torrente 2: Misión en Marbella</p><a href="https://mega.nz/folder/Tpok1aTI#QCojgotL9amn9QQ8jXPsYQ">descargar</a></div>
+    <div class="temporada"><img src="https://es.web.img2.acsta.net/pictures/16/02/16/12/19/556238.jpg" alt="Temporada 3"><p>Torrente 3: El protector</p><a href="https://mega.nz/folder/OlY0haiS#MVYoRma6X7cTflZ6pYUzGQ">descargar</a></div>
+    <div class="temporada"><img src="https://images.justwatch.com/poster/243673095/s718/temporada-4.jpg" alt="Temporada 4"><p> Torrente 4: Lethal Crisis</p><a href="https://mega.nz/folder/O04kRboJ#XBF8J1KRZPOPq4C6mDQhbg">descargar</a></div>
+    <div class="temporada"><img src="https://images.justwatch.com/poster/243673103/s718/temporada-5.jpg" alt="Temporada 5"><p>Torrente 5: Operación Eurovegas</p><a href="https://mega.nz/folder/v1ZlHIoR#YOA84HVJqdRwsEhf46uYcg">descargar</a></div>
+</div>
+  <!-- JavaScript para el buscador -->
+  <script>
+    const filtro = document.getElementById('filtro');
+    const contenedor = document.getElementById('contenedor');
+    const tarjetas = contenedor.getElementsByClassName('temporada');
+
+    filtro.addEventListener('input', function() {
+      const texto = this.value.toLowerCase();
+      Array.from(tarjetas).forEach(function(tarjeta) {
+        const titulo = tarjeta.querySelector('p').textContent.toLowerCase();
+        tarjeta.style.display = titulo.includes(texto) ? 'block' : 'none';
+      });
+    });
+  </script>
+</body>
+</html>
